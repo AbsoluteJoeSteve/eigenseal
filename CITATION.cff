@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use EigenSeal or any ESEAL reference certificate in your research, please cite this repository and the accompanying paper."
+title: "EigenSeal: Exact mathematical verification and Ed25519-signed certificates for LCS similarity matrices and Recognition Geometry"
+type: software
+version: "2.1.0"
+date-released: 2026-12-30
+license: MIT
+repository-code: "https://github.com/AbsoluteJoeSteve/eigenseal"
+authors:
+  - family-names: "Sancho Lagla"
+    given-names: "Jorge Esteban"
+    affiliation: "Universidad Técnica de Ambato"
+keywords:
+  - "recognition geometry"
+  - "longest common subsequence"
+  - "galois group"
+  - "spectral certification"
+  - "inertia"
+  - "ed25519"
+preferred-citation:
+  type: article
+  title: "How Many Observers Recognize a Weight Fiber? Recognition Cost, Observational Obstructions, and the Onset of Spectral Non-Solvability in Fibonacci Weight Fibers"
+  authors:
+    - family-names: "Sancho Lagla"
+      given-names: "Jorge Esteban"
+      affiliation: "Universidad Técnica de Ambato"
+  year: 2026
+  notes: "Version 3 (30 December 2026). Accompanied by reference certificates C5_v2.1.eseal.json, C6_v2.1.eseal.json, Q5_v2.1.eseal.json, and G8_v2.eseal.json."
+references:
+  - type: article
+    title: "Recognition Geometry"
+    authors:
+      - family-names: "Sancho Lagla"
+        given-names: "Jorge Esteban"
+    year: 2026
+    doi: "10.67166/c9cv5070"

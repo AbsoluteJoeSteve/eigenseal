@@ -1,0 +1,327 @@
+{
+  "build_hash": "1a46361a403e3e8c23db0526f00976cb5ec9e2b41b95405f863cb35290a95815",
+  "certificate_hash": "748806daefcf1c1b88716605e2f578b9cbdbdcf2d3a408ace7f7abb03b4237f2",
+  "certificate_id": "ESEAL-748806daefcf",
+  "engine": {
+    "build_hash_meaning": "SHA-256 of the exact builder script source bytes (identical across certificates emitted by this build)",
+    "cryptography_version": "38.0.4",
+    "name": "eigenseal-builder",
+    "python_version": "3.11.2",
+    "sympy_version": "1.13.3",
+    "version": "2.1.0"
+  },
+  "input": {
+    "alphabet": [
+      "1",
+      "2"
+    ],
+    "k": 8,
+    "weight": 5,
+    "words": [
+      "11111",
+      "1112",
+      "1121",
+      "1211",
+      "122",
+      "2111",
+      "212",
+      "221"
+    ]
+  },
+  "issued_at": "2026-12-30T14:42:21Z",
+  "issuer": "Jorge Esteban Sancho Lagla / EigenSeal Builder (local Ed25519 key)",
+  "name": "C5",
+  "notes": "Minimal binary Fibonacci fiber with non-solvable Galois group (S_5), still PSD (n_pos=7, n_zero=1, n_neg=0).",
+  "protocol": {
+    "canonicalization": "json-sort_keys-compact-ascii",
+    "canonicalization_test_vector": {
+      "canonical_string": "{\"a\":2,\"b\":1}",
+      "input": {
+        "a": 2,
+        "b": 1
+      },
+      "sha256": "d3626ac30a87e6f7a6428233b3c68299976865fa5508e4267c5415c76af7a772"
+    },
+    "inertia_convention": "named_dict(n_pos,n_zero,n_neg)",
+    "mode": "lcs",
+    "normalization": "integer_LCS",
+    "paper_reference": "How Many Observers Recognize a Weight Fiber? (v3, 30 Dec 2026)",
+    "quadrant_definition": {
+      "ALG": "at least one irreducible factor of chi(t) has non-solvable Galois group (no radical formula)",
+      "GEO": "negative inertia present (n_neg > 0; non-PSD / Euclidean obstruction)",
+      "not_ALG": "all irreducible factors of chi(t) have solvable Galois group (radical spectrum)",
+      "not_GEO": "no negative inertia (n_neg == 0; PSD)"
+    }
+  },
+  "results": {
+    "chi": [
+      "0",
+      "-136",
+      "724",
+      "-1508",
+      "1574",
+      "-870",
+      "245",
+      "-30",
+      "1"
+    ],
+    "det": "0",
+    "factors": [
+      [
+        [
+          "-2",
+          "1"
+        ],
+        1
+      ],
+      [
+        [
+          "-1",
+          "1"
+        ],
+        1
+      ],
+      [
+        [
+          "0",
+          "1"
+        ],
+        1
+      ],
+      [
+        [
+          "-68",
+          "260",
+          "-330",
+          "162",
+          "-27",
+          "1"
+        ],
+        1
+      ]
+    ],
+    "galois": {
+      "degree": 5,
+      "discriminant": "760651058176",
+      "discriminant_factors": {
+        "2": 10,
+        "21523": 1,
+        "34513": 1
+      },
+      "discriminant_is_square": false,
+      "galois_group": "S_5",
+      "irreducible_over_Q": true,
+      "modular_types": {
+        "3": [
+          5
+        ],
+        "43": [
+          1,
+          1,
+          1,
+          2
+        ],
+        "7": [
+          1,
+          1,
+          3
+        ]
+      },
+      "proof_route": "Irreducible prime degree 5 => transitive/primitive; p=43 unramified type [1,1,1,2] (transposition) => Jordan => S_5.",
+      "solvable_by_radicals": false,
+      "wild_factor_index": 3
+    },
+    "inertia": {
+      "n_neg": 0,
+      "n_pos": 7,
+      "n_zero": 1
+    },
+    "lcs_matrix": [
+      [
+        "5",
+        "3",
+        "3",
+        "3",
+        "1",
+        "3",
+        "1",
+        "1"
+      ],
+      [
+        "3",
+        "4",
+        "3",
+        "3",
+        "2",
+        "3",
+        "2",
+        "1"
+      ],
+      [
+        "3",
+        "3",
+        "4",
+        "3",
+        "2",
+        "3",
+        "2",
+        "2"
+      ],
+      [
+        "3",
+        "3",
+        "3",
+        "4",
+        "2",
+        "3",
+        "2",
+        "2"
+      ],
+      [
+        "1",
+        "2",
+        "2",
+        "2",
+        "3",
+        "1",
+        "2",
+        "2"
+      ],
+      [
+        "3",
+        "3",
+        "3",
+        "3",
+        "1",
+        "4",
+        "2",
+        "2"
+      ],
+      [
+        "1",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "3",
+        "2"
+      ],
+      [
+        "1",
+        "1",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "3"
+      ]
+    ],
+    "matrix_type": "integer_LCS_S_N",
+    "psd": true,
+    "quadrant": "ALG & not_GEO"
+  },
+  "schema": "EIGENSEAL-CERTIFICATE",
+  "schema_version": "2.1.0",
+  "scope": "INSTANCE",
+  "scope_limitations": [
+    "Certifies only this INSTANCE (scope=INSTANCE), not a universal theorem for all weights.",
+    "Does not certify optimality of recognition cost s_M(N) (requires exact set cover).",
+    "Does not certify cross-build reproducibility automatically; verify must report ACCEPTED (MATHEMATICAL) vs ACCEPTED (SAME_BUILD).",
+    "Signed with a locally generated Ed25519 key exported as eigenseal_v2.1_ed25519.pub; replace with your offline release key for production GitHub publishing."
+  ],
+  "signature": {
+    "algorithm": "Ed25519",
+    "key_id": "ED25519-fa05b9093b87",
+    "public_key_b64": "Rhk1gk1OxZIdyCrD2TpN+BK7f8EaoTecIPjkSTn6qEE=",
+    "signature_b64": "/OzePOUfqNfJrx7VYVLvZTn3smpnFybRrnwIe8+98XraCeCE0tX2PpdWbk+SBteiQB7loLuPSnrDOqSyUG0oCw==",
+    "signed_payload_rule": "canonical_json(cert excluding certificate_hash, certificate_id, signature)"
+  },
+  "witnesses": {
+    "kernel_vector": [
+      "0",
+      "1",
+      "0",
+      "0",
+      "-1",
+      "-1",
+      "0",
+      "1"
+    ],
+    "reversal_antisymmetric_block": {
+      "charpoly_asc": [
+        "0",
+        "2",
+        "-3",
+        "1"
+      ],
+      "dim": 3,
+      "matrix": [
+        [
+          "1",
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "1",
+          "0",
+          "1"
+        ]
+      ]
+    },
+    "reversal_symmetric_block": {
+      "charpoly_asc": [
+        "-68",
+        "260",
+        "-330",
+        "162",
+        "-27",
+        "1"
+      ],
+      "dim": 5,
+      "matrix": [
+        [
+          "5",
+          "6",
+          "6",
+          "2",
+          "1"
+        ],
+        [
+          "3",
+          "7",
+          "6",
+          "3",
+          "2"
+        ],
+        [
+          "3",
+          "6",
+          "7",
+          "4",
+          "2"
+        ],
+        [
+          "1",
+          "3",
+          "4",
+          "5",
+          "2"
+        ],
+        [
+          "1",
+          "4",
+          "4",
+          "4",
+          "3"
+        ]
+      ]
+    }
+  }
+}

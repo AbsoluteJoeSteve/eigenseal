@@ -1,0 +1,548 @@
+{
+  "build_hash": "1a46361a403e3e8c23db0526f00976cb5ec9e2b41b95405f863cb35290a95815",
+  "certificate_hash": "d6bb18c56e3678356604b70d0635531557a51b65185a952c613887c3e4be9097",
+  "certificate_id": "ESEAL-d6bb18c56e36",
+  "engine": {
+    "build_hash_meaning": "SHA-256 of the exact builder script source bytes (identical across certificates emitted by this build)",
+    "cryptography_version": "38.0.4",
+    "name": "eigenseal-builder",
+    "python_version": "3.11.2",
+    "sympy_version": "1.13.3",
+    "version": "2.1.0"
+  },
+  "input": {
+    "alphabet": [
+      "1",
+      "2"
+    ],
+    "k": 13,
+    "weight": 6,
+    "words": [
+      "111111",
+      "11112",
+      "11121",
+      "11211",
+      "1122",
+      "12111",
+      "1212",
+      "1221",
+      "21111",
+      "2112",
+      "2121",
+      "2211",
+      "222"
+    ]
+  },
+  "issued_at": "2026-12-30T14:42:21Z",
+  "issuer": "Jorge Esteban Sancho Lagla / EigenSeal Builder (local Ed25519 key)",
+  "name": "C6",
+  "notes": "Minimal full binary Fibonacci fiber with negative inertia (n_pos=10, n_zero=2, n_neg=1) and Galois group S_9.",
+  "protocol": {
+    "canonicalization": "json-sort_keys-compact-ascii",
+    "canonicalization_test_vector": {
+      "canonical_string": "{\"a\":2,\"b\":1}",
+      "input": {
+        "a": 2,
+        "b": 1
+      },
+      "sha256": "d3626ac30a87e6f7a6428233b3c68299976865fa5508e4267c5415c76af7a772"
+    },
+    "inertia_convention": "named_dict(n_pos,n_zero,n_neg)",
+    "mode": "lcs",
+    "normalization": "integer_LCS",
+    "paper_reference": "How Many Observers Recognize a Weight Fiber? (v3, 30 Dec 2026)",
+    "quadrant_definition": {
+      "ALG": "at least one irreducible factor of chi(t) has non-solvable Galois group (no radical formula)",
+      "GEO": "negative inertia present (n_neg > 0; non-PSD / Euclidean obstruction)",
+      "not_ALG": "all irreducible factors of chi(t) have solvable Galois group (radical spectrum)",
+      "not_GEO": "no negative inertia (n_neg == 0; PSD)"
+    }
+  },
+  "results": {
+    "chi": [
+      "0",
+      "0",
+      "720",
+      "-4340",
+      "4374",
+      "18776",
+      "-60728",
+      "80042",
+      "-58728",
+      "25561",
+      "-6530",
+      "911",
+      "-58",
+      "1"
+    ],
+    "det": "0",
+    "factors": [
+      [
+        [
+          "0",
+          "1"
+        ],
+        2
+      ],
+      [
+        [
+          "5",
+          "-5",
+          "1"
+        ],
+        1
+      ],
+      [
+        [
+          "144",
+          "-724",
+          "122",
+          "4022",
+          "-8148",
+          "7056",
+          "-3060",
+          "641",
+          "-53",
+          "1"
+        ],
+        1
+      ]
+    ],
+    "galois": {
+      "degree": 9,
+      "discriminant": "180119675861589185954221370166043648",
+      "discriminant_factors": {
+        "103": 1,
+        "13": 1,
+        "2": 10,
+        "212772674658343": 1,
+        "617397362959501": 1
+      },
+      "discriminant_is_square": false,
+      "galois_group": "S_9",
+      "irreducible_over_Q": true,
+      "modular_types": {
+        "11": [
+          9
+        ],
+        "47": [
+          1,
+          1,
+          2,
+          5
+        ],
+        "97": [
+          1,
+          1,
+          7
+        ]
+      },
+      "proof_route": "Irreducible degree 9 => transitive; p=97 unramified type [1,1,7] (7-cycle) => primitive; p=47 unramified type [1,1,2,5] => sigma^5 is transposition => Jordan => S_9.",
+      "solvable_by_radicals": false,
+      "wild_factor_index": 2
+    },
+    "inertia": {
+      "n_neg": 1,
+      "n_pos": 10,
+      "n_zero": 2
+    },
+    "lcs_matrix": [
+      [
+        "6",
+        "4",
+        "4",
+        "4",
+        "2",
+        "4",
+        "2",
+        "2",
+        "4",
+        "2",
+        "2",
+        "2",
+        "0"
+      ],
+      [
+        "4",
+        "5",
+        "4",
+        "4",
+        "3",
+        "4",
+        "3",
+        "2",
+        "4",
+        "3",
+        "2",
+        "2",
+        "1"
+      ],
+      [
+        "4",
+        "4",
+        "5",
+        "4",
+        "3",
+        "4",
+        "3",
+        "3",
+        "4",
+        "3",
+        "3",
+        "2",
+        "1"
+      ],
+      [
+        "4",
+        "4",
+        "4",
+        "5",
+        "3",
+        "4",
+        "3",
+        "3",
+        "4",
+        "3",
+        "3",
+        "3",
+        "1"
+      ],
+      [
+        "2",
+        "3",
+        "3",
+        "3",
+        "4",
+        "2",
+        "3",
+        "3",
+        "2",
+        "3",
+        "2",
+        "2",
+        "2"
+      ],
+      [
+        "4",
+        "4",
+        "4",
+        "4",
+        "2",
+        "5",
+        "3",
+        "3",
+        "4",
+        "3",
+        "3",
+        "3",
+        "1"
+      ],
+      [
+        "2",
+        "3",
+        "3",
+        "3",
+        "3",
+        "3",
+        "4",
+        "3",
+        "2",
+        "3",
+        "3",
+        "2",
+        "2"
+      ],
+      [
+        "2",
+        "2",
+        "3",
+        "3",
+        "3",
+        "3",
+        "3",
+        "4",
+        "2",
+        "2",
+        "3",
+        "3",
+        "2"
+      ],
+      [
+        "4",
+        "4",
+        "4",
+        "4",
+        "2",
+        "4",
+        "2",
+        "2",
+        "5",
+        "3",
+        "3",
+        "3",
+        "1"
+      ],
+      [
+        "2",
+        "3",
+        "3",
+        "3",
+        "3",
+        "3",
+        "3",
+        "2",
+        "3",
+        "4",
+        "3",
+        "3",
+        "2"
+      ],
+      [
+        "2",
+        "2",
+        "3",
+        "3",
+        "2",
+        "3",
+        "3",
+        "3",
+        "3",
+        "3",
+        "4",
+        "3",
+        "2"
+      ],
+      [
+        "2",
+        "2",
+        "2",
+        "3",
+        "2",
+        "3",
+        "2",
+        "3",
+        "3",
+        "3",
+        "3",
+        "4",
+        "2"
+      ],
+      [
+        "0",
+        "1",
+        "1",
+        "1",
+        "2",
+        "1",
+        "2",
+        "2",
+        "1",
+        "2",
+        "2",
+        "2",
+        "3"
+      ]
+    ],
+    "matrix_type": "integer_LCS_S_N",
+    "psd": false,
+    "quadrant": "ALG & GEO"
+  },
+  "schema": "EIGENSEAL-CERTIFICATE",
+  "schema_version": "2.1.0",
+  "scope": "INSTANCE",
+  "scope_limitations": [
+    "Certifies only this INSTANCE (scope=INSTANCE), not a universal theorem for all weights.",
+    "Does not certify optimality of recognition cost s_M(N) (requires exact set cover).",
+    "Does not certify cross-build reproducibility automatically; verify must report ACCEPTED (MATHEMATICAL) vs ACCEPTED (SAME_BUILD).",
+    "Signed with a locally generated Ed25519 key exported as eigenseal_v2.1_ed25519.pub; replace with your offline release key for production GitHub publishing."
+  ],
+  "signature": {
+    "algorithm": "Ed25519",
+    "key_id": "ED25519-fa05b9093b87",
+    "public_key_b64": "Rhk1gk1OxZIdyCrD2TpN+BK7f8EaoTecIPjkSTn6qEE=",
+    "signature_b64": "dmp0Ch4MLk2Q8lA5gnnScuOUhAHIUka10fMChiq+NYz96ATV4xW4OHzG/wdhgjuCN23MGFVa9MxdTVvxHrRWAA==",
+    "signed_payload_rule": "canonical_json(cert excluding certificate_hash, certificate_id, signature)"
+  },
+  "witnesses": {
+    "negative_principal_minor": {
+      "det": "-19",
+      "indices": [
+        1,
+        4,
+        5,
+        7,
+        9
+      ]
+    },
+    "negative_witness": {
+      "quadratic_value": "-3",
+      "vector": [
+        "0",
+        "3",
+        "0",
+        "0",
+        "-3",
+        "-4",
+        "0",
+        "3",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    "reversal_antisymmetric_block": {
+      "charpoly_asc": [
+        "0",
+        "0",
+        "5",
+        "-5",
+        "1"
+      ],
+      "dim": 4,
+      "matrix": [
+        [
+          "1",
+          "0",
+          "1",
+          "1"
+        ],
+        [
+          "0",
+          "1",
+          "1",
+          "0"
+        ],
+        [
+          "1",
+          "1",
+          "2",
+          "1"
+        ],
+        [
+          "1",
+          "0",
+          "1",
+          "1"
+        ]
+      ]
+    },
+    "reversal_symmetric_block": {
+      "charpoly_asc": [
+        "144",
+        "-724",
+        "122",
+        "4022",
+        "-8148",
+        "7056",
+        "-3060",
+        "641",
+        "-53",
+        "1"
+      ],
+      "dim": 9,
+      "matrix": [
+        [
+          "6",
+          "8",
+          "8",
+          "4",
+          "4",
+          "4",
+          "2",
+          "2",
+          "0"
+        ],
+        [
+          "4",
+          "9",
+          "8",
+          "4",
+          "5",
+          "5",
+          "2",
+          "3",
+          "1"
+        ],
+        [
+          "4",
+          "8",
+          "9",
+          "4",
+          "5",
+          "6",
+          "3",
+          "3",
+          "1"
+        ],
+        [
+          "4",
+          "8",
+          "8",
+          "5",
+          "6",
+          "6",
+          "3",
+          "3",
+          "1"
+        ],
+        [
+          "2",
+          "5",
+          "5",
+          "3",
+          "6",
+          "5",
+          "3",
+          "3",
+          "2"
+        ],
+        [
+          "2",
+          "5",
+          "6",
+          "3",
+          "5",
+          "7",
+          "3",
+          "3",
+          "2"
+        ],
+        [
+          "2",
+          "4",
+          "6",
+          "3",
+          "6",
+          "6",
+          "4",
+          "2",
+          "2"
+        ],
+        [
+          "2",
+          "6",
+          "6",
+          "3",
+          "6",
+          "6",
+          "2",
+          "4",
+          "2"
+        ],
+        [
+          "0",
+          "2",
+          "2",
+          "1",
+          "4",
+          "4",
+          "2",
+          "2",
+          "3"
+        ]
+      ]
+    }
+  }
+}
